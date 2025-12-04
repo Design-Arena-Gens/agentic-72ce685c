@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  min-height: 100vh;
+  background-color: #040411;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
